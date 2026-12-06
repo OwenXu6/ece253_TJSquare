@@ -1,0 +1,68 @@
+restore cpu-prefix 20/160
+restore cpu-prefix 40/160
+restore cpu-prefix 60/160
+restore cpu-prefix 80/160
+restore cpu-prefix 100/160
+restore cpu-prefix 120/160
+restore cpu-prefix 140/160
+restore cpu-prefix 160/160
+OMP: Warning #96: Cannot form a team with 4 threads, using 1 instead.
+OMP: Hint Consider unsetting KMP_DEVICE_THREAD_LIMIT (KMP_ALL_THREADS), KMP_TEAMS_THREAD_LIMIT, and OMP_THREAD_LIMIT (if any are set).
+restore gpu 10/320
+restore gpu 20/320
+restore gpu 30/320
+restore gpu 40/320
+restore gpu 50/320
+restore gpu 60/320
+restore gpu 70/320
+restore gpu 80/320
+restore gpu 90/320
+restore gpu 100/320
+restore gpu 110/320
+restore gpu 120/320
+restore gpu 130/320
+restore gpu 140/320
+restore gpu 150/320
+restore gpu 160/320
+restore gpu 170/320
+restore gpu 180/320
+restore gpu 190/320
+restore gpu 200/320
+restore gpu 210/320
+restore gpu 220/320
+restore gpu 230/320
+restore gpu 240/320
+restore gpu 250/320
+restore gpu 260/320
+restore gpu 270/320
+restore gpu 280/320
+restore gpu 290/320
+restore gpu 300/320
+restore gpu 310/320
+restore gpu 320/320
+restore cpu 20/160
+restore cpu 40/160
+restore cpu 60/160
+restore cpu 80/160
+restore cpu 100/160
+restore cpu 120/160
+restore cpu 140/160
+restore cpu 160/160
+score 40/480
+score 80/480
+score 120/480
+score 160/480
+score 200/480
+score 240/480
+score 280/480
+score 320/480
+score 360/480
+score 400/480
+score 440/480
+score 480/480
+set=sdqa  split=val  method=unet:ckpt=gain_ub_s  type=combined  n=16  cer_w=0.3720  wer_w=0.4601
+set=sdqa  split=val  method=unet:ckpt=gain_ub_s>wiener:lam=0.01,boundary=reflect  type=combined  n=16  cer_w=0.5551  wer_w=0.7177
+set=sdqa  split=val  method=wiener:lam=0.01,boundary=reflect>unet:ckpt=gain_ub_s  type=combined  n=16  cer_w=0.5535  wer_w=0.7026
+set=synthetic  split=val  method=unet:ckpt=gain_ub_s  type=combined  n=144  cer_w=0.7975  wer_w=0.8814  psnr=15.7495  ssim=0.8245
+set=synthetic  split=val  method=unet:ckpt=gain_ub_s>wiener:lam=0.01,boundary=reflect  type=combined  n=144  cer_w=0.5724  wer_w=0.7419  psnr=15.3514  ssim=0.7750
+set=synthetic  split=val  method=wiener:lam=0.01,boundary=reflect>unet:ckpt=gain_ub_s  type=combined  n=144  cer_w=0.6414  wer_w=0.7626  psnr=14.7258  ssim=0.7387

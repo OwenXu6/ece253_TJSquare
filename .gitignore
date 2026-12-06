@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+# LaTeX build files
+*.aux
+*.log
+!11_Experiments/logs/*.log
+*.out
+*.synctex.gz
+# data and large artifacts are intentionally not tracked
+08_Project_Data/raw/
+08_Project_Data/processed/
+11_Experiments/outputs/
+11_Experiments/outputs_own/
+11_Experiments/runs/**/cache/
+*.npy

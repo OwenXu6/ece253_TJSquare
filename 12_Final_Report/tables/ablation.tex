@@ -1,0 +1,30 @@
+\begin{table}[t]\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Validation ablations used for every frozen choice (CER \%, PSNR dB). Test data were not used.}\label{tab:ablation}
+\begin{tabular}{@{}llcc@{}}\toprule Choice & Setting & CER & PSNR\\\midrule
+Closing $s$ (SD7K) & 15 & 12.8 & 12.76\\
+Closing $s$ (SD7K) & 31 & 13.8 & 13.36\\
+Closing $s$ (SD7K) & 61 & 14.4 & 14.24\\
+\midrule
+U-Net (SD7K) & gain, unbounded & 11.9 & 24.28\\
+U-Net (SD7K) & gain $[1,4]$, smoothed & 13.0 & 22.99\\
+U-Net (SD7K) & gain $[1,4]$, no smoothing/TV & 12.5 & 22.99\\
+U-Net (SD7K) & direct output & 13.6 & 23.09\\
+U-Net (SDQA) & gain, unbounded & 6.0 & --\\
+U-Net (SDQA) & gain $[1,4]$, smoothed & 6.0 & --\\
+U-Net (SDQA) & no smoothing/TV & 7.2 & --\\
+U-Net (SDQA) & direct output & 8.1 & --\\
+\midrule
+Wiener $\lambda$ (real) & 0.001 & 80.7 & --\\
+Wiener $\lambda$ (real) & 0.01 & 52.5 & --\\
+Wiener $\lambda$ (real) & 0.1 & 49.6 & --\\
+Boundary (real) & none & 52.9 & --\\
+Boundary (real) & reflect & 52.5 & --\\
+Boundary (real) & taper & 53.1 & --\\
+\midrule
+MPRNet (real) & pretrained & 41.3 & --\\
+MPRNet (synthetic) & pretrained & 59.2 & 21.28\\
+MPRNet (real) & ft, $\eta=0$ & 19.9 & --\\
+MPRNet (synthetic) & ft, $\eta=0$ & 42.8 & 25.59\\
+MPRNet (real) & ft, $\eta=0.1$ & 21.5 & --\\
+MPRNet (synthetic) & ft, $\eta=0.1$ & 42.9 & 25.44\\
+\bottomrule\end{tabular}\end{table}

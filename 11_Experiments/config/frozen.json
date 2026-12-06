@@ -1,0 +1,19 @@
+{
+  "_note": "Selected on VALIDATION data only (synthetic val pages + SmartDoc-QA val docs + SD7K val). Test splits untouched until all entries are frozen.",
+  "illum_morph": {"close": 15, "sigma": 7, "c": 0.98, "eps": 0.05,
+                  "evidence": "val weighted CER: SD7K 12.8% (31: 13.8%, 61: 14.4%), SmartDoc-QA 2.5% (2.8%, 2.8%), synthetic tie"},
+  "wiener_blind": {"lam": 0.01, "boundary": "reflect", "psf_grid": "lengths 5/9/15/21/31 x angles 0..150 step 30, OCR-confidence on central 60%x35% crop",
+                   "evidence": "pooled val CER 53.5% (lam 1e-3: 57.6%, 1e-1: 68.6%); boundary on real val: reflect 52.5%, none 52.9%, taper 53.1%"},
+  "joint_order": {"choice": "illumination first, D(I(Y))",
+                  "evidence": "val CER synthetic combined: I>D 53.8% vs D>I 62.3%; SmartDoc-QA combined: 51.2% vs 55.8%"},
+  "unet_selection_rule": "macro-average of weighted val CER over {SD7K val, SmartDoc-QA val illumination, synthetic val illumination}; must not raise clean-reference CER by > 0.5 pp",
+  "unet": {"ckpt": "gain_ub_s",
+           "evidence": "val macro CER (SD7K / SDQA-illum / synth-illum): gain_ub_s 8.45% (11.9/6.0/7.4), gain_b_s 8.66% (13.0/6.0/7.0), gain_b_ns 9.05%, direct 11.00%; clean ref 2.43% -> 2.65% (+0.22 pp, within 0.5 pp limit). gain_ub_s vs gain_b_s difference is within noise."},
+  "mprnet_selection_rule": "macro-average of weighted val CER over {synthetic val motion, SmartDoc-QA val motion}",
+  "mprnet": {"weights": "runs/mprnet_ft_eta0/best.pth",
+             "evidence": "val macro CER: ft eta=0 31.35% (synth 42.8 / real 19.9), ft eta=0.1 32.18% (42.9 / 21.5), pretrained 50.25% (59.2 / 41.3), input 63.1% (78.2 / 48.1); fine-tune val L1 0.0392 -> 0.0215 (eta 0), 0.0218 (eta 0.1)"},
+  "joint_order_mprnet": {"evidence": "val CER (synthetic / real), macro: morph>F 42.5/25.1 = 33.8; F>morph 43.9/23.3 = 33.6; unet>F 43.5/25.8 = 34.65; F>unet 44.8/26.8 = 35.8. Order effect with MPRNet <= 1.2 pp (within noise); with Wiener 3-8 pp."},
+  "joint_best_pipeline": {"choice": "F>morph, i.e. I_morph(D_mprft(Y))", "rule": "lowest macro val CER over synthetic + SmartDoc-QA combined",
+                          "evidence": "33.6% vs runner-up morph>F 33.8% (tie within noise); best classical pair morph>wiener 52.5%"},
+  "joint_order_unet_wiener": {"evidence": "val CER U>D vs D>U: synthetic 57.2% vs 64.1%; real 55.5% vs 55.4% -> illumination first (consistent with classical)"}
+}

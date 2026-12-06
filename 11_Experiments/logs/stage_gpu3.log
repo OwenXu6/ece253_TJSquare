@@ -1,0 +1,168 @@
+OMP: Warning #96: Cannot form a team with 4 threads, using 1 instead.
+OMP: Hint Consider unsetting KMP_DEVICE_THREAD_LIMIT (KMP_ALL_THREADS), KMP_TEAMS_THREAD_LIMIT, and OMP_THREAD_LIMIT (if any are set).
+restore gpu 10/48
+restore gpu 20/48
+restore gpu 30/48
+restore gpu 40/48
+restore gpu 48/48
+restore cpu 20/48
+restore cpu 40/48
+restore cpu 48/48
+score 40/96
+score 80/96
+score 96/96
+set=sdqa  split=test  method=input  type=clean  n=8  cer_w=0.0056  wer_w=0.0154
+set=sdqa  split=test  method=input  type=illumination  n=16  cer_w=0.0543  wer_w=0.0673
+set=sdqa  split=test  method=mprnet  type=clean  n=8  cer_w=0.1158  wer_w=0.1890
+set=sdqa  split=test  method=mprnet  type=illumination  n=16  cer_w=0.0594  wer_w=0.0825
+set=sdqa  split=test  method=mprnet:weights=runs/mprnet_ft_eta0/best.pth  type=clean  n=8  cer_w=0.0063  wer_w=0.0176
+set=sdqa  split=test  method=mprnet:weights=runs/mprnet_ft_eta0/best.pth  type=illumination  n=16  cer_w=0.0509  wer_w=0.0655
+set=sdqa  split=test  method=mprnet:weights=runs/mprnet_ft_eta0/best.pth>morph:close=15  type=clean  n=8  cer_w=0.0077  wer_w=0.0199
+set=sdqa  split=test  method=mprnet:weights=runs/mprnet_ft_eta0/best.pth>morph:close=15  type=illumination  n=16  cer_w=0.0066  wer_w=0.0176
+C01 input 0 0
+C02 input 4 13
+C03 input 0 1
+C04 input 546 654
+C05 input 162 206
+C06 input 25 47
+C07 input 110 168
+C08 input 0 0
+C09 input 120 161
+C10 input 109 146
+C11 input 52 69
+C12 input 27 41
+C13 input 0 0
+C14 input 0 0
+C15 input 44 57
+C16 input 0 0
+C01 morph:close=15 1 4
+C02 morph:close=15 1 1
+C03 morph:close=15 0 1
+C04 morph:close=15 958 1143
+C05 morph:close=15 165 211
+C06 morph:close=15 104 197
+C07 morph:close=15 107 153
+C08 morph:close=15 0 0
+C09 morph:close=15 164 212
+C10 morph:close=15 158 200
+C11 morph:close=15 77 108
+C12 morph:close=15 50 68
+C13 morph:close=15 0 0
+C14 morph:close=15 0 0
+C15 morph:close=15 96 123
+C16 morph:close=15 0 0
+OMP: Warning #96: Cannot form a team with 4 threads, using 1 instead.
+OMP: Hint Consider unsetting KMP_DEVICE_THREAD_LIMIT (KMP_ALL_THREADS), KMP_TEAMS_THREAD_LIMIT, and OMP_THREAD_LIMIT (if any are set).
+C01 unet:ckpt=gain_ub_s 6 15
+C02 unet:ckpt=gain_ub_s 6 21
+C03 unet:ckpt=gain_ub_s 0 0
+C04 unet:ckpt=gain_ub_s 930 1107
+C05 unet:ckpt=gain_ub_s 169 217
+C06 unet:ckpt=gain_ub_s 87 171
+C07 unet:ckpt=gain_ub_s 126 180
+C08 unet:ckpt=gain_ub_s 0 0
+C09 unet:ckpt=gain_ub_s 166 214
+C10 unet:ckpt=gain_ub_s 130 162
+C11 unet:ckpt=gain_ub_s 78 105
+C12 unet:ckpt=gain_ub_s 78 102
+C13 unet:ckpt=gain_ub_s 0 0
+C14 unet:ckpt=gain_ub_s 0 0
+C15 unet:ckpt=gain_ub_s 82 100
+C16 unet:ckpt=gain_ub_s 0 0
+C01 wiener:lam=0.01,boundary=reflect 61 138
+C02 wiener:lam=0.01,boundary=reflect 21 66
+C03 wiener:lam=0.01,boundary=reflect 0 1
+C04 wiener:lam=0.01,boundary=reflect 43 75
+C05 wiener:lam=0.01,boundary=reflect 67 101
+C06 wiener:lam=0.01,boundary=reflect 69 127
+C07 wiener:lam=0.01,boundary=reflect 72 142
+C08 wiener:lam=0.01,boundary=reflect 2 2
+C09 wiener:lam=0.01,boundary=reflect 26 36
+C10 wiener:lam=0.01,boundary=reflect 101 144
+C11 wiener:lam=0.01,boundary=reflect 22 73
+C12 wiener:lam=0.01,boundary=reflect 23 39
+C13 wiener:lam=0.01,boundary=reflect 0 0
+C14 wiener:lam=0.01,boundary=reflect 0 0
+C15 wiener:lam=0.01,boundary=reflect 5 15
+C16 wiener:lam=0.01,boundary=reflect 0 0
+C01 mprnet 2 6
+C02 mprnet 0 4
+C03 mprnet 0 2
+C04 mprnet 603 720
+C05 mprnet 161 206
+C06 mprnet 43 84
+C07 mprnet 95 155
+C08 mprnet 0 0
+C09 mprnet 120 158
+C10 mprnet 123 163
+C11 mprnet 71 96
+C12 mprnet 52 66
+C13 mprnet 0 0
+C14 mprnet 0 0
+C15 mprnet 48 58
+C16 mprnet 0 0
+C01 mprnet:weights=runs/mprnet_ft_eta0/best.pth 4 6
+C02 mprnet:weights=runs/mprnet_ft_eta0/best.pth 12 34
+C03 mprnet:weights=runs/mprnet_ft_eta0/best.pth 0 0
+C04 mprnet:weights=runs/mprnet_ft_eta0/best.pth 542 637
+C05 mprnet:weights=runs/mprnet_ft_eta0/best.pth 146 187
+C06 mprnet:weights=runs/mprnet_ft_eta0/best.pth 95 177
+C07 mprnet:weights=runs/mprnet_ft_eta0/best.pth 111 164
+C08 mprnet:weights=runs/mprnet_ft_eta0/best.pth 0 0
+C09 mprnet:weights=runs/mprnet_ft_eta0/best.pth 113 152
+C10 mprnet:weights=runs/mprnet_ft_eta0/best.pth 123 165
+C11 mprnet:weights=runs/mprnet_ft_eta0/best.pth 73 95
+C12 mprnet:weights=runs/mprnet_ft_eta0/best.pth 57 77
+C13 mprnet:weights=runs/mprnet_ft_eta0/best.pth 0 0
+C14 mprnet:weights=runs/mprnet_ft_eta0/best.pth 0 0
+C15 mprnet:weights=runs/mprnet_ft_eta0/best.pth 46 60
+C16 mprnet:weights=runs/mprnet_ft_eta0/best.pth 4 9
+C01 morph:close=15>mprnet:weights=runs/mprnet_ft_eta0/best.pth 6 23
+C02 morph:close=15>mprnet:weights=runs/mprnet_ft_eta0/best.pth 6 13
+C03 morph:close=15>mprnet:weights=runs/mprnet_ft_eta0/best.pth 0 0
+C04 morph:close=15>mprnet:weights=runs/mprnet_ft_eta0/best.pth 968 1151
+C05 morph:close=15>mprnet:weights=runs/mprnet_ft_eta0/best.pth 169 215
+C06 morph:close=15>mprnet:weights=runs/mprnet_ft_eta0/best.pth 119 206
+C07 morph:close=15>mprnet:weights=runs/mprnet_ft_eta0/best.pth 78 137
+C08 morph:close=15>mprnet:weights=runs/mprnet_ft_eta0/best.pth 0 0
+C09 morph:close=15>mprnet:weights=runs/mprnet_ft_eta0/best.pth 162 210
+C10 morph:close=15>mprnet:weights=runs/mprnet_ft_eta0/best.pth 149 192
+C11 morph:close=15>mprnet:weights=runs/mprnet_ft_eta0/best.pth 94 117
+C12 morph:close=15>mprnet:weights=runs/mprnet_ft_eta0/best.pth 90 121
+C13 morph:close=15>mprnet:weights=runs/mprnet_ft_eta0/best.pth 0 0
+C14 morph:close=15>mprnet:weights=runs/mprnet_ft_eta0/best.pth 0 0
+C15 morph:close=15>mprnet:weights=runs/mprnet_ft_eta0/best.pth 95 122
+C16 morph:close=15>mprnet:weights=runs/mprnet_ft_eta0/best.pth 12 23
+C01 unet:ckpt=gain_ub_s>mprnet:weights=runs/mprnet_ft_eta0/best.pth 30 68
+C02 unet:ckpt=gain_ub_s>mprnet:weights=runs/mprnet_ft_eta0/best.pth 11 24
+C03 unet:ckpt=gain_ub_s>mprnet:weights=runs/mprnet_ft_eta0/best.pth 1 2
+C04 unet:ckpt=gain_ub_s>mprnet:weights=runs/mprnet_ft_eta0/best.pth 913 1081
+C05 unet:ckpt=gain_ub_s>mprnet:weights=runs/mprnet_ft_eta0/best.pth 169 215
+C06 unet:ckpt=gain_ub_s>mprnet:weights=runs/mprnet_ft_eta0/best.pth 133 211
+C07 unet:ckpt=gain_ub_s>mprnet:weights=runs/mprnet_ft_eta0/best.pth 117 171
+C08 unet:ckpt=gain_ub_s>mprnet:weights=runs/mprnet_ft_eta0/best.pth 0 0
+C09 unet:ckpt=gain_ub_s>mprnet:weights=runs/mprnet_ft_eta0/best.pth 166 214
+C10 unet:ckpt=gain_ub_s>mprnet:weights=runs/mprnet_ft_eta0/best.pth 170 218
+C11 unet:ckpt=gain_ub_s>mprnet:weights=runs/mprnet_ft_eta0/best.pth 96 119
+C12 unet:ckpt=gain_ub_s>mprnet:weights=runs/mprnet_ft_eta0/best.pth 91 120
+C13 unet:ckpt=gain_ub_s>mprnet:weights=runs/mprnet_ft_eta0/best.pth 0 0
+C14 unet:ckpt=gain_ub_s>mprnet:weights=runs/mprnet_ft_eta0/best.pth 0 0
+C15 unet:ckpt=gain_ub_s>mprnet:weights=runs/mprnet_ft_eta0/best.pth 81 103
+C16 unet:ckpt=gain_ub_s>mprnet:weights=runs/mprnet_ft_eta0/best.pth 10 40
+C01 morph:close=15>wiener:lam=0.01,boundary=reflect 77 158
+C02 morph:close=15>wiener:lam=0.01,boundary=reflect 65 153
+C03 morph:close=15>wiener:lam=0.01,boundary=reflect 0 1
+C04 morph:close=15>wiener:lam=0.01,boundary=reflect 236 489
+C05 morph:close=15>wiener:lam=0.01,boundary=reflect 76 108
+C06 morph:close=15>wiener:lam=0.01,boundary=reflect 106 179
+C07 morph:close=15>wiener:lam=0.01,boundary=reflect 81 152
+C08 morph:close=15>wiener:lam=0.01,boundary=reflect 6 12
+C09 morph:close=15>wiener:lam=0.01,boundary=reflect 98 138
+C10 morph:close=15>wiener:lam=0.01,boundary=reflect 139 189
+C11 morph:close=15>wiener:lam=0.01,boundary=reflect 25 81
+C12 morph:close=15>wiener:lam=0.01,boundary=reflect 28 51
+C13 morph:close=15>wiener:lam=0.01,boundary=reflect 0 0
+C14 morph:close=15>wiener:lam=0.01,boundary=reflect 0 0
+C15 morph:close=15>wiener:lam=0.01,boundary=reflect 18 53
+C16 morph:close=15>wiener:lam=0.01,boundary=reflect 11 25
+GPU3_DONE

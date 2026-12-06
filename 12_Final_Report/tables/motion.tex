@@ -1,0 +1,10 @@
+\begin{table*}[t]\centering\small\setlength{\tabcolsep}{6pt}
+\caption{Motion blur, held-out test, CER (\%). Wiener = blind PSF search; MPRNet = pretrained; MPRNet-ft = fine-tuned on synthetic training documents ($\eta=0$, selected on validation). $^\ast$Known-kernel diagnostic, not a deployable method. Bold as in Table~\ref{tab:illum}.}\label{tab:motion}
+\begin{tabular}{@{}lccccc@{}}\toprule
+Dataset & Input & Wiener & MPRNet & MPRNet-ft & Wiener$^\ast$\\\midrule
+Synthetic line PSFs & 61.1 & \textbf{38.3} & \textbf{38.7} & \textbf{18.9} & \textbf{3.6}\\
+SmartDoc-QA hand shake & 42.9 & 42.8 & \textbf{30.3} & \textbf{6.9} & --\\
+Hradi\v{s} text crops$^\dagger$ & 48.1 & \textbf{37.8} & \textbf{35.3} & \textbf{21.1} & \textbf{17.8}\\
+\midrule\multicolumn{6}{@{}l}{\emph{PSNR (dB), synthetic}}\\
+Synthetic & 20.20 & 20.00 & 21.44 & 26.71 & 27.45\\
+\bottomrule\end{tabular}\end{table*}

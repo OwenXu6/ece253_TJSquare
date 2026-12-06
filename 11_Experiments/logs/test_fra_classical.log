@@ -1,0 +1,31 @@
+restore cpu 20/130
+restore cpu 40/130
+restore cpu 60/130
+restore cpu 80/130
+restore cpu 100/130
+restore cpu 120/130
+restore cpu 130/130
+score 40/130
+score 80/130
+score 120/130
+score 130/130
+set=sdqa  split=test  method=input  type=clean  n=4  cer_w=0.3249  wer_w=0.3814
+set=sdqa  split=test  method=input  type=combined  n=7  cer_w=0.8184  wer_w=0.9124
+set=sdqa  split=test  method=input  type=illumination  n=8  cer_w=0.3305  wer_w=0.5403
+set=sdqa  split=test  method=input  type=motion  n=7  cer_w=0.9610  wer_w=0.9954
+set=sdqa  split=test  method=morph:close=15  type=clean  n=4  cer_w=0.3649  wer_w=0.6102
+set=sdqa  split=test  method=morph:close=15  type=combined  n=7  cer_w=0.5463  wer_w=0.8664
+set=sdqa  split=test  method=morph:close=15  type=illumination  n=8  cer_w=0.3170  wer_w=0.5657
+set=sdqa  split=test  method=morph:close=15  type=motion  n=7  cer_w=0.8223  wer_w=1.1313
+set=sdqa  split=test  method=morph:close=15>wiener:lam=0.01,boundary=reflect  type=clean  n=4  cer_w=1.1719  wer_w=2.6610
+set=sdqa  split=test  method=morph:close=15>wiener:lam=0.01,boundary=reflect  type=combined  n=7  cer_w=1.0566  wer_w=1.7627
+set=sdqa  split=test  method=morph:close=15>wiener:lam=0.01,boundary=reflect  type=illumination  n=8  cer_w=0.9689  wer_w=2.0847
+set=sdqa  split=test  method=morph:close=15>wiener:lam=0.01,boundary=reflect  type=motion  n=7  cer_w=0.9506  wer_w=1.0369
+set=sdqa  split=test  method=wiener:lam=0.01,boundary=reflect  type=clean  n=4  cer_w=0.9978  wer_w=2.0297
+set=sdqa  split=test  method=wiener:lam=0.01,boundary=reflect  type=combined  n=7  cer_w=0.9342  wer_w=1.3456
+set=sdqa  split=test  method=wiener:lam=0.01,boundary=reflect  type=illumination  n=8  cer_w=1.1019  wer_w=2.1377
+set=sdqa  split=test  method=wiener:lam=0.01,boundary=reflect  type=motion  n=7  cer_w=0.9789  wer_w=1.0000
+set=sdqa  split=test  method=wiener:lam=0.01,boundary=reflect>morph:close=15  type=clean  n=4  cer_w=0.9281  wer_w=1.8941
+set=sdqa  split=test  method=wiener:lam=0.01,boundary=reflect>morph:close=15  type=combined  n=7  cer_w=0.9220  wer_w=1.2396
+set=sdqa  split=test  method=wiener:lam=0.01,boundary=reflect>morph:close=15  type=illumination  n=8  cer_w=0.9586  wer_w=2.0021
+set=sdqa  split=test  method=wiener:lam=0.01,boundary=reflect>morph:close=15  type=motion  n=7  cer_w=0.9696  wer_w=1.0023

@@ -1,0 +1,242 @@
+restore cpu 20/1454
+restore cpu 40/1454
+restore cpu 60/1454
+restore cpu 80/1454
+restore cpu 100/1454
+restore cpu 120/1454
+restore cpu 140/1454
+restore cpu 160/1454
+restore cpu 180/1454
+restore cpu 200/1454
+restore cpu 220/1454
+restore cpu 240/1454
+restore cpu 260/1454
+restore cpu 280/1454
+restore cpu 300/1454
+restore cpu 320/1454
+restore cpu 340/1454
+restore cpu 360/1454
+restore cpu 380/1454
+restore cpu 400/1454
+restore cpu 420/1454
+restore cpu 440/1454
+restore cpu 460/1454
+restore cpu 480/1454
+restore cpu 500/1454
+restore cpu 520/1454
+restore cpu 540/1454
+restore cpu 560/1454
+restore cpu 580/1454
+restore cpu 600/1454
+restore cpu 620/1454
+restore cpu 640/1454
+restore cpu 660/1454
+restore cpu 680/1454
+restore cpu 700/1454
+restore cpu 720/1454
+restore cpu 740/1454
+restore cpu 760/1454
+restore cpu 780/1454
+restore cpu 800/1454
+restore cpu 820/1454
+restore cpu 840/1454
+restore cpu 860/1454
+restore cpu 880/1454
+restore cpu 900/1454
+restore cpu 920/1454
+restore cpu 940/1454
+restore cpu 960/1454
+restore cpu 980/1454
+restore cpu 1000/1454
+restore cpu 1020/1454
+restore cpu 1040/1454
+restore cpu 1060/1454
+restore cpu 1080/1454
+restore cpu 1100/1454
+restore cpu 1120/1454
+restore cpu 1140/1454
+restore cpu 1160/1454
+restore cpu 1180/1454
+restore cpu 1200/1454
+restore cpu 1220/1454
+restore cpu 1240/1454
+restore cpu 1260/1454
+restore cpu 1280/1454
+restore cpu 1300/1454
+restore cpu 1320/1454
+restore cpu 1340/1454
+restore cpu 1360/1454
+restore cpu 1380/1454
+restore cpu 1400/1454
+restore cpu 1420/1454
+restore cpu 1440/1454
+restore cpu 1454/1454
+score 40/1454
+score 80/1454
+score 120/1454
+score 160/1454
+score 200/1454
+score 240/1454
+score 280/1454
+score 320/1454
+score 360/1454
+score 400/1454
+score 440/1454
+score 480/1454
+score 520/1454
+score 560/1454
+score 600/1454
+score 640/1454
+score 680/1454
+score 720/1454
+score 760/1454
+score 800/1454
+score 840/1454
+score 880/1454
+score 920/1454
+score 960/1454
+score 1000/1454
+score 1040/1454
+score 1080/1454
+score 1120/1454
+score 1160/1454
+score 1200/1454
+score 1240/1454
+score 1280/1454
+score 1320/1454
+score 1360/1454
+score 1400/1454
+score 1440/1454
+score 1454/1454
+set=jung  split=test  method=input  type=illumination  n=87  cer_w=0.4143  wer_w=0.5264  psnr=15.0974  ssim=0.8809
+set=jung  split=test  method=morph:close=15  type=illumination  n=87  cer_w=0.3548  wer_w=0.4985  psnr=19.3534  ssim=0.8785
+set=kligler  split=test  method=input  type=illumination  n=300  cer_w=0.6060  wer_w=0.7325  psnr=14.6365  ssim=0.8599
+set=kligler  split=test  method=morph:close=15  type=illumination  n=300  cer_w=0.5431  wer_w=0.6514  psnr=10.9076  ssim=0.7924
+set=sd7k  split=test  method=input  type=illumination  n=300  cer_w=0.6678  wer_w=0.7321  psnr=14.5781  ssim=0.8573
+set=sd7k  split=test  method=morph:close=15  type=illumination  n=300  cer_w=0.1305  wer_w=0.1964  psnr=13.6139  ssim=0.8425
+set=sdqa  split=test  method=input  type=clean  n=8  cer_w=0.0056  wer_w=0.0154
+set=sdqa  split=test  method=input  type=illumination  n=16  cer_w=0.0543  wer_w=0.0673
+set=sdqa  split=test  method=morph:close=15  type=clean  n=8  cer_w=0.0070  wer_w=0.0180
+set=sdqa  split=test  method=morph:close=15  type=illumination  n=16  cer_w=0.0049  wer_w=0.0141
+set=synthetic  split=test  method=input  type=illumination  n=16  cer_w=0.1965  wer_w=0.2274  psnr=15.9164  ssim=0.9471
+set=synthetic  split=test  method=morph:close=15  type=illumination  n=16  cer_w=0.0275  wer_w=0.0506  psnr=33.3582  ssim=0.9972
+restore cpu 20/498
+restore cpu 40/498
+restore cpu 60/498
+restore cpu 80/498
+restore cpu 100/498
+restore cpu 120/498
+restore cpu 140/498
+restore cpu 160/498
+restore cpu 180/498
+restore cpu 200/498
+restore cpu 220/498
+restore cpu 240/498
+restore cpu 260/498
+restore cpu 280/498
+restore cpu 300/498
+restore cpu 320/498
+restore cpu 340/498
+restore cpu 360/498
+restore cpu 380/498
+restore cpu 400/498
+restore cpu 420/498
+restore cpu 440/498
+restore cpu 460/498
+restore cpu 480/498
+restore cpu 498/498
+score 40/498
+score 80/498
+score 120/498
+score 160/498
+score 200/498
+score 240/498
+score 280/498
+score 320/498
+score 360/498
+score 400/498
+score 440/498
+score 480/498
+score 498/498
+set=hradis  split=test  method=input  type=motion  n=94  cer_w=0.4815  wer_w=0.6031  psnr=inf  ssim=0.9018
+set=hradis  split=test  method=wiener:lam=0.01,boundary=reflect  type=motion  n=94  cer_w=0.3779  wer_w=0.5431  psnr=20.9788  ssim=0.8873
+set=hradis  split=test  method=wiener_oracle:lam=0.001,boundary=reflect  type=motion  n=94  cer_w=0.1780  wer_w=0.3185  psnr=inf  ssim=0.9103
+set=synthetic  split=test  method=input  type=motion  n=72  cer_w=0.6108  wer_w=0.7691  psnr=20.2040  ssim=0.8766
+set=synthetic  split=test  method=wiener:lam=0.01,boundary=reflect  type=motion  n=72  cer_w=0.3830  wer_w=0.6276  psnr=19.9956  ssim=0.8274
+set=synthetic  split=test  method=wiener_oracle:lam=0.001,boundary=reflect  type=motion  n=72  cer_w=0.0362  wer_w=0.0680  psnr=27.4537  ssim=0.9343
+restore cpu 20/32
+restore cpu 32/32
+score 32/32
+set=sdqa  split=test  method=input  type=motion  n=16  cer_w=0.4288  wer_w=0.5872
+set=sdqa  split=test  method=wiener:lam=0.01,boundary=reflect  type=motion  n=16  cer_w=0.4281  wer_w=0.6667
+restore cpu 20/800
+restore cpu 40/800
+restore cpu 60/800
+restore cpu 80/800
+restore cpu 100/800
+restore cpu 120/800
+restore cpu 140/800
+restore cpu 160/800
+restore cpu 180/800
+restore cpu 200/800
+restore cpu 220/800
+restore cpu 240/800
+restore cpu 260/800
+restore cpu 280/800
+restore cpu 300/800
+restore cpu 320/800
+restore cpu 340/800
+restore cpu 360/800
+restore cpu 380/800
+restore cpu 400/800
+restore cpu 420/800
+restore cpu 440/800
+restore cpu 460/800
+restore cpu 480/800
+restore cpu 500/800
+restore cpu 520/800
+restore cpu 540/800
+restore cpu 560/800
+restore cpu 580/800
+restore cpu 600/800
+restore cpu 620/800
+restore cpu 640/800
+restore cpu 660/800
+restore cpu 680/800
+restore cpu 700/800
+restore cpu 720/800
+restore cpu 740/800
+restore cpu 760/800
+restore cpu 780/800
+restore cpu 800/800
+score 40/800
+score 80/800
+score 120/800
+score 160/800
+score 200/800
+score 240/800
+score 280/800
+score 320/800
+score 360/800
+score 400/800
+score 440/800
+score 480/800
+score 520/800
+score 560/800
+score 600/800
+score 640/800
+score 680/800
+score 720/800
+score 760/800
+score 800/800
+set=sdqa  split=test  method=input  type=combined  n=16  cer_w=0.8377  wer_w=0.8655
+set=sdqa  split=test  method=morph:close=15  type=combined  n=16  cer_w=0.3733  wer_w=0.4610
+set=sdqa  split=test  method=morph:close=15>wiener:lam=0.01,boundary=reflect  type=combined  n=16  cer_w=0.5414  wer_w=0.6857
+set=sdqa  split=test  method=wiener:lam=0.01,boundary=reflect  type=combined  n=16  cer_w=0.7201  wer_w=0.7969
+set=sdqa  split=test  method=wiener:lam=0.01,boundary=reflect>morph:close=15  type=combined  n=16  cer_w=0.5141  wer_w=0.6962
+set=synthetic  split=test  method=input  type=combined  n=144  cer_w=0.6879  wer_w=0.8156  psnr=13.7328  ssim=0.8338
+set=synthetic  split=test  method=morph:close=15  type=combined  n=144  cer_w=0.6015  wer_w=0.7681  psnr=19.5639  ssim=0.8745
+set=synthetic  split=test  method=morph:close=15>wiener:lam=0.01,boundary=reflect  type=combined  n=144  cer_w=0.3916  wer_w=0.6355  psnr=18.6930  ssim=0.7907
+set=synthetic  split=test  method=wiener:lam=0.01,boundary=reflect  type=combined  n=144  cer_w=0.5635  wer_w=0.7277  psnr=13.1073  ssim=0.7321
+set=synthetic  split=test  method=wiener:lam=0.01,boundary=reflect>morph:close=15  type=combined  n=144  cer_w=0.4760  wer_w=0.6839  psnr=17.2192  ssim=0.7481
+TEST_CLASSICAL_DONE

@@ -1,0 +1,44 @@
+OMP: Warning #96: Cannot form a team with 4 threads, using 1 instead.
+OMP: Hint Consider unsetting KMP_DEVICE_THREAD_LIMIT (KMP_ALL_THREADS), KMP_TEAMS_THREAD_LIMIT, and OMP_THREAD_LIMIT (if any are set).
+restore gpu 10/88
+restore gpu 20/88
+restore gpu 30/88
+restore gpu 40/88
+restore gpu 50/88
+restore gpu 60/88
+restore gpu 70/88
+restore gpu 80/88
+restore gpu 88/88
+{"epoch": 0, "val_l1": 0.03917807765795563}
+{"epoch": 1, "train_loss": 0.09593356103015442, "val_l1": 0.027660622488800374, "sec": 2767}
+{"epoch": 2, "train_loss": 0.07758721525780857, "val_l1": 0.025153309064232115, "sec": 1954}
+{"epoch": 3, "train_loss": 0.06910315314152589, "val_l1": 0.02264211906064399, "sec": 1963}
+{"epoch": 4, "train_loss": 0.06511784307503451, "val_l1": 0.021555860556873085, "sec": 1940}
+{"epoch": 5, "train_loss": 0.061760371262207625, "val_l1": 0.02153751932128974, "sec": 1906}
+{"epoch": 0, "val_l1": 0.03917807765795563}
+{"epoch": 1, "train_loss": 0.11125471068546176, "val_l1": 0.027604336818228603, "sec": 1900}
+{"epoch": 2, "train_loss": 0.09105804324460526, "val_l1": 0.02506449002936506, "sec": 1898}
+{"epoch": 3, "train_loss": 0.08097845623580117, "val_l1": 0.02241993148468661, "sec": 1891}
+{"epoch": 4, "train_loss": 0.07963728807245692, "val_l1": 0.023996305024051406, "sec": 1893}
+{"epoch": 5, "train_loss": 0.07457294314944496, "val_l1": 0.021774541971960087, "sec": 1886}
+OMP: Warning #96: Cannot form a team with 4 threads, using 1 instead.
+OMP: Hint Consider unsetting KMP_DEVICE_THREAD_LIMIT (KMP_ALL_THREADS), KMP_TEAMS_THREAD_LIMIT, and OMP_THREAD_LIMIT (if any are set).
+restore gpu 10/176
+restore gpu 20/176
+restore gpu 30/176
+restore gpu 40/176
+restore gpu 50/176
+restore gpu 60/176
+restore gpu 70/176
+restore gpu 80/176
+restore gpu 90/176
+restore gpu 100/176
+restore gpu 110/176
+restore gpu 120/176
+restore gpu 130/176
+restore gpu 140/176
+restore gpu 150/176
+restore gpu 160/176
+restore gpu 170/176
+restore gpu 176/176
+GPU_STAGE_DONE

@@ -1,0 +1,65 @@
+OMP: Warning #96: Cannot form a team with 4 threads, using 1 instead.
+OMP: Hint Consider unsetting KMP_DEVICE_THREAD_LIMIT (KMP_ALL_THREADS), KMP_TEAMS_THREAD_LIMIT, and OMP_THREAD_LIMIT (if any are set).
+restore gpu 10/432
+restore gpu 20/432
+restore gpu 30/432
+restore gpu 40/432
+restore gpu 50/432
+restore gpu 60/432
+restore gpu 70/432
+restore gpu 80/432
+restore gpu 90/432
+restore gpu 100/432
+restore gpu 110/432
+restore gpu 120/432
+restore gpu 130/432
+restore gpu 140/432
+restore gpu 150/432
+restore gpu 160/432
+restore gpu 170/432
+restore gpu 180/432
+restore gpu 190/432
+restore gpu 200/432
+restore gpu 210/432
+restore gpu 220/432
+restore gpu 230/432
+restore gpu 240/432
+restore gpu 250/432
+restore gpu 260/432
+restore gpu 270/432
+restore gpu 280/432
+restore gpu 290/432
+restore gpu 300/432
+restore gpu 310/432
+restore gpu 320/432
+restore gpu 330/432
+restore gpu 340/432
+restore gpu 350/432
+restore gpu 360/432
+restore gpu 370/432
+restore gpu 380/432
+restore gpu 390/432
+restore gpu 400/432
+restore gpu 410/432
+restore gpu 420/432
+restore gpu 430/432
+restore gpu 432/432
+score 40/432
+score 80/432
+score 120/432
+score 160/432
+score 200/432
+score 240/432
+score 280/432
+score 320/432
+score 360/432
+score 400/432
+score 432/432
+set=sd7k  split=val  method=unet:ckpt=direct  type=illumination  n=176  cer_w=0.1359  wer_w=0.2291  psnr=23.0934  ssim=0.9147
+set=sd7k  split=val  method=unet:ckpt=gain_b_s  type=illumination  n=176  cer_w=0.1300  wer_w=0.2181  psnr=22.9943  ssim=0.9388
+set=sdqa  split=val  method=unet:ckpt=direct  type=clean  n=8  cer_w=0.0226  wer_w=0.0536
+set=sdqa  split=val  method=unet:ckpt=direct  type=illumination  n=16  cer_w=0.0813  wer_w=0.1052
+set=sdqa  split=val  method=unet:ckpt=gain_b_s  type=clean  n=8  cer_w=0.0238  wer_w=0.0557
+set=sdqa  split=val  method=unet:ckpt=gain_b_s  type=illumination  n=16  cer_w=0.0600  wer_w=0.0868
+set=synthetic  split=val  method=unet:ckpt=direct  type=illumination  n=16  cer_w=0.1129  wer_w=0.2694  psnr=18.8272  ssim=0.9424
+set=synthetic  split=val  method=unet:ckpt=gain_b_s  type=illumination  n=16  cer_w=0.0699  wer_w=0.1777  psnr=21.2551  ssim=0.9876

@@ -1,0 +1,394 @@
+OMP: Warning #96: Cannot form a team with 4 threads, using 1 instead.
+OMP: Hint Consider unsetting KMP_DEVICE_THREAD_LIMIT (KMP_ALL_THREADS), KMP_TEAMS_THREAD_LIMIT, and OMP_THREAD_LIMIT (if any are set).
+restore gpu 10/2940
+restore gpu 20/2940
+restore gpu 30/2940
+restore gpu 40/2940
+restore gpu 50/2940
+restore gpu 60/2940
+restore gpu 70/2940
+restore gpu 80/2940
+restore gpu 90/2940
+restore gpu 100/2940
+restore gpu 110/2940
+restore gpu 120/2940
+restore gpu 130/2940
+restore gpu 140/2940
+restore gpu 150/2940
+restore gpu 160/2940
+restore gpu 170/2940
+restore gpu 180/2940
+restore gpu 190/2940
+restore gpu 200/2940
+restore gpu 210/2940
+restore gpu 220/2940
+restore gpu 230/2940
+restore gpu 240/2940
+restore gpu 250/2940
+restore gpu 260/2940
+restore gpu 270/2940
+restore gpu 280/2940
+restore gpu 290/2940
+restore gpu 300/2940
+restore gpu 310/2940
+restore gpu 320/2940
+restore gpu 330/2940
+restore gpu 340/2940
+restore gpu 350/2940
+restore gpu 360/2940
+restore gpu 370/2940
+restore gpu 380/2940
+restore gpu 390/2940
+restore gpu 400/2940
+restore gpu 410/2940
+restore gpu 420/2940
+restore gpu 430/2940
+restore gpu 440/2940
+restore gpu 450/2940
+restore gpu 460/2940
+restore gpu 470/2940
+restore gpu 480/2940
+restore gpu 490/2940
+restore gpu 500/2940
+restore gpu 510/2940
+restore gpu 520/2940
+restore gpu 530/2940
+restore gpu 540/2940
+restore gpu 550/2940
+restore gpu 560/2940
+restore gpu 570/2940
+restore gpu 580/2940
+restore gpu 590/2940
+restore gpu 600/2940
+restore gpu 610/2940
+restore gpu 620/2940
+restore gpu 630/2940
+restore gpu 640/2940
+restore gpu 650/2940
+restore gpu 660/2940
+restore gpu 670/2940
+restore gpu 680/2940
+restore gpu 690/2940
+restore gpu 700/2940
+restore gpu 710/2940
+restore gpu 720/2940
+restore gpu 730/2940
+restore gpu 740/2940
+restore gpu 750/2940
+restore gpu 760/2940
+restore gpu 770/2940
+restore gpu 780/2940
+restore gpu 790/2940
+restore gpu 800/2940
+restore gpu 810/2940
+restore gpu 820/2940
+restore gpu 830/2940
+restore gpu 840/2940
+restore gpu 850/2940
+restore gpu 860/2940
+restore gpu 870/2940
+restore gpu 880/2940
+restore gpu 890/2940
+restore gpu 900/2940
+restore gpu 910/2940
+restore gpu 920/2940
+restore gpu 930/2940
+restore gpu 940/2940
+restore gpu 950/2940
+restore gpu 960/2940
+restore gpu 970/2940
+restore gpu 980/2940
+restore gpu 990/2940
+restore gpu 1000/2940
+restore gpu 1010/2940
+restore gpu 1020/2940
+restore gpu 1030/2940
+restore gpu 1040/2940
+restore gpu 1050/2940
+restore gpu 1060/2940
+restore gpu 1070/2940
+restore gpu 1080/2940
+restore gpu 1090/2940
+restore gpu 1100/2940
+restore gpu 1110/2940
+restore gpu 1120/2940
+restore gpu 1130/2940
+restore gpu 1140/2940
+restore gpu 1150/2940
+restore gpu 1160/2940
+restore gpu 1170/2940
+restore gpu 1180/2940
+restore gpu 1190/2940
+restore gpu 1200/2940
+restore gpu 1210/2940
+restore gpu 1220/2940
+restore gpu 1230/2940
+restore gpu 1240/2940
+restore gpu 1250/2940
+restore gpu 1260/2940
+restore gpu 1270/2940
+restore gpu 1280/2940
+restore gpu 1290/2940
+restore gpu 1300/2940
+restore gpu 1310/2940
+restore gpu 1320/2940
+restore gpu 1330/2940
+restore gpu 1340/2940
+restore gpu 1350/2940
+restore gpu 1360/2940
+restore gpu 1370/2940
+restore gpu 1380/2940
+restore gpu 1390/2940
+restore gpu 1400/2940
+restore gpu 1410/2940
+restore gpu 1420/2940
+restore gpu 1430/2940
+restore gpu 1440/2940
+restore gpu 1450/2940
+restore gpu 1460/2940
+restore gpu 1470/2940
+restore gpu 1480/2940
+restore gpu 1490/2940
+restore gpu 1500/2940
+restore gpu 1510/2940
+restore gpu 1520/2940
+restore gpu 1530/2940
+restore gpu 1540/2940
+restore gpu 1550/2940
+restore gpu 1560/2940
+restore gpu 1570/2940
+restore gpu 1580/2940
+restore gpu 1590/2940
+restore gpu 1600/2940
+restore gpu 1610/2940
+restore gpu 1620/2940
+restore gpu 1630/2940
+restore gpu 1640/2940
+restore gpu 1650/2940
+restore gpu 1660/2940
+restore gpu 1670/2940
+restore gpu 1680/2940
+restore gpu 1690/2940
+restore gpu 1700/2940
+restore gpu 1710/2940
+restore gpu 1720/2940
+restore gpu 1730/2940
+restore gpu 1740/2940
+restore gpu 1750/2940
+restore gpu 1760/2940
+restore gpu 1770/2940
+restore gpu 1780/2940
+restore gpu 1790/2940
+restore gpu 1800/2940
+restore gpu 1810/2940
+restore gpu 1820/2940
+restore gpu 1830/2940
+restore gpu 1840/2940
+restore gpu 1850/2940
+restore gpu 1860/2940
+restore gpu 1870/2940
+restore gpu 1880/2940
+restore gpu 1890/2940
+restore gpu 1900/2940
+restore gpu 1910/2940
+restore gpu 1920/2940
+restore gpu 1930/2940
+restore gpu 1940/2940
+restore gpu 1950/2940
+restore gpu 1960/2940
+restore gpu 1970/2940
+restore gpu 1980/2940
+restore gpu 1990/2940
+restore gpu 2000/2940
+restore gpu 2010/2940
+restore gpu 2020/2940
+restore gpu 2030/2940
+restore gpu 2040/2940
+restore gpu 2050/2940
+restore gpu 2060/2940
+restore gpu 2070/2940
+restore gpu 2080/2940
+restore gpu 2090/2940
+restore gpu 2100/2940
+restore gpu 2110/2940
+restore gpu 2120/2940
+restore gpu 2130/2940
+restore gpu 2140/2940
+restore gpu 2150/2940
+restore gpu 2160/2940
+restore gpu 2170/2940
+restore gpu 2180/2940
+restore gpu 2190/2940
+restore gpu 2200/2940
+restore gpu 2210/2940
+restore gpu 2220/2940
+restore gpu 2230/2940
+restore gpu 2240/2940
+restore gpu 2250/2940
+restore gpu 2260/2940
+restore gpu 2270/2940
+restore gpu 2280/2940
+restore gpu 2290/2940
+restore gpu 2300/2940
+restore gpu 2310/2940
+restore gpu 2320/2940
+restore gpu 2330/2940
+restore gpu 2340/2940
+restore gpu 2350/2940
+restore gpu 2360/2940
+restore gpu 2370/2940
+restore gpu 2380/2940
+restore gpu 2390/2940
+restore gpu 2400/2940
+restore gpu 2410/2940
+restore gpu 2420/2940
+restore gpu 2430/2940
+restore gpu 2440/2940
+restore gpu 2450/2940
+restore gpu 2460/2940
+restore gpu 2470/2940
+restore gpu 2480/2940
+restore gpu 2490/2940
+restore gpu 2500/2940
+restore gpu 2510/2940
+restore gpu 2520/2940
+restore gpu 2530/2940
+restore gpu 2540/2940
+restore gpu 2550/2940
+restore gpu 2560/2940
+restore gpu 2570/2940
+restore gpu 2580/2940
+restore gpu 2590/2940
+restore gpu 2600/2940
+restore gpu 2610/2940
+restore gpu 2620/2940
+restore gpu 2630/2940
+restore gpu 2640/2940
+restore gpu 2650/2940
+restore gpu 2660/2940
+restore gpu 2670/2940
+restore gpu 2680/2940
+restore gpu 2690/2940
+restore gpu 2700/2940
+restore gpu 2710/2940
+restore gpu 2720/2940
+restore gpu 2730/2940
+restore gpu 2740/2940
+restore gpu 2750/2940
+restore gpu 2760/2940
+restore gpu 2770/2940
+restore gpu 2780/2940
+restore gpu 2790/2940
+restore gpu 2800/2940
+restore gpu 2810/2940
+restore gpu 2820/2940
+restore gpu 2830/2940
+restore gpu 2840/2940
+restore gpu 2850/2940
+restore gpu 2860/2940
+restore gpu 2870/2940
+restore gpu 2880/2940
+restore gpu 2890/2940
+restore gpu 2900/2940
+restore gpu 2910/2940
+restore gpu 2920/2940
+restore gpu 2930/2940
+restore gpu 2940/2940
+score 40/2940
+score 80/2940
+score 120/2940
+score 160/2940
+score 200/2940
+score 240/2940
+score 280/2940
+score 320/2940
+score 360/2940
+score 400/2940
+score 440/2940
+score 480/2940
+score 520/2940
+score 560/2940
+score 600/2940
+score 640/2940
+score 680/2940
+score 720/2940
+score 760/2940
+score 800/2940
+score 840/2940
+score 880/2940
+score 920/2940
+score 960/2940
+score 1000/2940
+score 1040/2940
+score 1080/2940
+score 1120/2940
+score 1160/2940
+score 1200/2940
+score 1240/2940
+score 1280/2940
+score 1320/2940
+score 1360/2940
+score 1400/2940
+score 1440/2940
+score 1480/2940
+score 1520/2940
+score 1560/2940
+score 1600/2940
+score 1640/2940
+score 1680/2940
+score 1720/2940
+score 1760/2940
+score 1800/2940
+score 1840/2940
+score 1880/2940
+score 1920/2940
+score 1960/2940
+score 2000/2940
+score 2040/2940
+score 2080/2940
+score 2120/2940
+score 2160/2940
+score 2200/2940
+score 2240/2940
+score 2280/2940
+score 2320/2940
+score 2360/2940
+score 2400/2940
+score 2440/2940
+score 2480/2940
+score 2520/2940
+score 2560/2940
+score 2600/2940
+score 2640/2940
+score 2680/2940
+score 2720/2940
+score 2760/2940
+score 2800/2940
+score 2840/2940
+score 2880/2940
+score 2920/2940
+score 2940/2940
+set=jung  split=test  method=unet:ckpt=direct  type=illumination  n=87  cer_w=0.3486  wer_w=0.4947  psnr=19.3161  ssim=0.8891
+set=jung  split=test  method=unet:ckpt=gain_b_ns  type=illumination  n=87  cer_w=0.3175  wer_w=0.4823  psnr=19.6258  ssim=0.9034
+set=jung  split=test  method=unet:ckpt=gain_b_s  type=illumination  n=87  cer_w=0.3127  wer_w=0.4676  psnr=20.9921  ssim=0.9037
+set=jung  split=test  method=unet:ckpt=gain_ub_s  type=illumination  n=87  cer_w=0.3179  wer_w=0.4694  psnr=18.3383  ssim=0.9005
+set=kligler  split=test  method=unet:ckpt=direct  type=illumination  n=300  cer_w=0.6805  wer_w=0.7831  psnr=21.7319  ssim=0.8684
+set=kligler  split=test  method=unet:ckpt=gain_b_ns  type=illumination  n=300  cer_w=0.5347  wer_w=0.6344  psnr=19.4677  ssim=0.8806
+set=kligler  split=test  method=unet:ckpt=gain_b_s  type=illumination  n=300  cer_w=0.4676  wer_w=0.5691  psnr=19.1383  ssim=0.8804
+set=kligler  split=test  method=unet:ckpt=gain_ub_s  type=illumination  n=300  cer_w=0.5262  wer_w=0.6117  psnr=20.9487  ssim=0.8887
+set=sd7k  split=test  method=unet:ckpt=direct  type=illumination  n=300  cer_w=0.1027  wer_w=0.1817  psnr=23.1965  ssim=0.9104
+set=sd7k  split=test  method=unet:ckpt=gain_b_ns  type=illumination  n=300  cer_w=0.1470  wer_w=0.2180  psnr=22.4123  ssim=0.9224
+set=sd7k  split=test  method=unet:ckpt=gain_b_s  type=illumination  n=300  cer_w=0.1495  wer_w=0.2204  psnr=22.3962  ssim=0.9221
+set=sd7k  split=test  method=unet:ckpt=gain_ub_s  type=illumination  n=300  cer_w=0.1131  wer_w=0.1837  psnr=24.0421  ssim=0.9197
+set=sdqa  split=test  method=unet:ckpt=direct  type=clean  n=8  cer_w=0.0062  wer_w=0.0150
+set=sdqa  split=test  method=unet:ckpt=direct  type=illumination  n=24  cer_w=0.0445  wer_w=0.0620
+set=sdqa  split=test  method=unet:ckpt=gain_b_ns  type=clean  n=8  cer_w=0.0055  wer_w=0.0143
+set=sdqa  split=test  method=unet:ckpt=gain_b_ns  type=illumination  n=24  cer_w=0.0633  wer_w=0.0791
+set=sdqa  split=test  method=unet:ckpt=gain_b_s  type=clean  n=8  cer_w=0.0065  wer_w=0.0165
+set=sdqa  split=test  method=unet:ckpt=gain_b_s  type=illumination  n=24  cer_w=0.0437  wer_w=0.0588
+set=sdqa  split=test  method=unet:ckpt=gain_ub_s  type=clean  n=8  cer_w=0.0063  wer_w=0.0173
+set=sdqa  split=test  method=unet:ckpt=gain_ub_s  type=illumination  n=24  cer_w=0.0377  wer_w=0.0522
+set=synthetic  split=test  method=unet:ckpt=direct  type=illumination  n=16  cer_w=0.0384  wer_w=0.0684  psnr=19.3382  ssim=0.9047
+set=synthetic  split=test  method=unet:ckpt=gain_b_ns  type=illumination  n=16  cer_w=0.0285  wer_w=0.0511  psnr=21.0694  ssim=0.9867
+set=synthetic  split=test  method=unet:ckpt=gain_b_s  type=illumination  n=16  cer_w=0.0285  wer_w=0.0506  psnr=21.4201  ssim=0.9893
+set=synthetic  split=test  method=unet:ckpt=gain_ub_s  type=illumination  n=16  cer_w=0.0369  wer_w=0.0604  psnr=18.9043  ssim=0.9842

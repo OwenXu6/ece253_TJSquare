@@ -1,0 +1,20 @@
+\begin{table}[t]\centering\small
+\caption{Joint artifacts (shading + motion), held-out test, CER (\%). $D(I(Y))$: illumination first. $^\star$Final pipeline, frozen on validation (Table~\ref{tab:joint_val}) before any test result was inspected. Bold as in Table~\ref{tab:illum}.}\label{tab:joint}
+\begin{tabular}{@{}lccc@{}}\toprule
+Pipeline & Synthetic & SmartDoc-QA & PSNR (syn.)\\\midrule
+Input & 68.8 & 83.8 & 13.73\\
+$I_{morph}$ & \textbf{60.1} & \textbf{37.3} & 19.56\\
+$I_{unet}$ & 62.2 & \textbf{33.1} & 16.17\\
+$D_{wiener}$ & 56.4 & 72.0 & 13.11\\
+$D_{mpr}$ & \textbf{35.0} & \textbf{59.0} & 14.92\\
+\midrule
+$D_{wiener}(I_{morph})$ & \textbf{39.2} & \textbf{54.1} & 18.69\\
+$I_{morph}(D_{wiener})$ & 47.6 & \textbf{51.4} & 17.22\\
+$D_{wiener}(I_{unet})$ & 45.3 & \textbf{51.8} & 15.20\\
+$I_{unet}(D_{wiener})$ & 49.7 & \textbf{49.9} & 14.65\\
+\midrule
+$D_{mpr}(I_{morph})$ & \textbf{17.8} & \textbf{21.6} & 24.44\\
+$I_{morph}(D_{mpr})^\star$ & \textbf{18.8} & \textbf{24.2} & 24.88\\
+$D_{mpr}(I_{unet})$ & \textbf{19.0} & \textbf{24.0} & 17.65\\
+$I_{unet}(D_{mpr})$ & \textbf{20.2} & \textbf{23.8} & 17.71\\
+\bottomrule\end{tabular}\end{table}

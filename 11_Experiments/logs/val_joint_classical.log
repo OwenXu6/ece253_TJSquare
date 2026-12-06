@@ -1,0 +1,70 @@
+restore cpu 20/800
+restore cpu 40/800
+restore cpu 60/800
+restore cpu 80/800
+restore cpu 100/800
+restore cpu 120/800
+restore cpu 140/800
+restore cpu 160/800
+restore cpu 180/800
+restore cpu 200/800
+restore cpu 220/800
+restore cpu 240/800
+restore cpu 260/800
+restore cpu 280/800
+restore cpu 300/800
+restore cpu 320/800
+restore cpu 340/800
+restore cpu 360/800
+restore cpu 380/800
+restore cpu 400/800
+restore cpu 420/800
+restore cpu 440/800
+restore cpu 460/800
+restore cpu 480/800
+restore cpu 500/800
+restore cpu 520/800
+restore cpu 540/800
+restore cpu 560/800
+restore cpu 580/800
+restore cpu 600/800
+restore cpu 620/800
+restore cpu 640/800
+restore cpu 660/800
+restore cpu 680/800
+restore cpu 700/800
+restore cpu 720/800
+restore cpu 740/800
+restore cpu 760/800
+restore cpu 780/800
+restore cpu 800/800
+score 40/800
+score 80/800
+score 120/800
+score 160/800
+score 200/800
+score 240/800
+score 280/800
+score 320/800
+score 360/800
+score 400/800
+score 440/800
+score 480/800
+score 520/800
+score 560/800
+score 600/800
+score 640/800
+score 680/800
+score 720/800
+score 760/800
+score 800/800
+set=sdqa  split=val  method=input  type=combined  n=16  cer_w=0.7964  wer_w=0.8288
+set=sdqa  split=val  method=morph:close=15  type=combined  n=16  cer_w=0.3780  wer_w=0.4579
+set=sdqa  split=val  method=morph:close=15>wiener:lam=0.01,boundary=reflect  type=combined  n=16  cer_w=0.5115  wer_w=0.6921
+set=sdqa  split=val  method=wiener:lam=0.01,boundary=reflect  type=combined  n=16  cer_w=0.7367  wer_w=0.8173
+set=sdqa  split=val  method=wiener:lam=0.01,boundary=reflect>morph:close=15  type=combined  n=16  cer_w=0.5579  wer_w=0.7369
+set=synthetic  split=val  method=input  type=combined  n=144  cer_w=0.8458  wer_w=0.9093  psnr=12.8059  ssim=0.7864
+set=synthetic  split=val  method=morph:close=15  type=combined  n=144  cer_w=0.7788  wer_w=0.8791  psnr=19.5850  ssim=0.8376
+set=synthetic  split=val  method=morph:close=15>wiener:lam=0.01,boundary=reflect  type=combined  n=144  cer_w=0.5382  wer_w=0.7218  psnr=19.4502  ssim=0.7995
+set=synthetic  split=val  method=wiener:lam=0.01,boundary=reflect  type=combined  n=144  cer_w=0.7025  wer_w=0.8112  psnr=12.4359  ssim=0.7158
+set=synthetic  split=val  method=wiener:lam=0.01,boundary=reflect>morph:close=15  type=combined  n=144  cer_w=0.6231  wer_w=0.7617  psnr=18.1813  ssim=0.7451

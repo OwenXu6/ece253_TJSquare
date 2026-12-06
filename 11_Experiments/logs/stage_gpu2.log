@@ -1,0 +1,379 @@
+restore cpu-prefix 20/160
+restore cpu-prefix 40/160
+restore cpu-prefix 60/160
+restore cpu-prefix 80/160
+restore cpu-prefix 100/160
+restore cpu-prefix 120/160
+restore cpu-prefix 140/160
+restore cpu-prefix 160/160
+OMP: Warning #96: Cannot form a team with 4 threads, using 1 instead.
+OMP: Hint Consider unsetting KMP_DEVICE_THREAD_LIMIT (KMP_ALL_THREADS), KMP_TEAMS_THREAD_LIMIT, and OMP_THREAD_LIMIT (if any are set).
+restore gpu 10/640
+restore gpu 20/640
+restore gpu 30/640
+restore gpu 40/640
+restore gpu 50/640
+restore gpu 60/640
+restore gpu 70/640
+restore gpu 80/640
+restore gpu 90/640
+restore gpu 100/640
+restore gpu 110/640
+restore gpu 120/640
+restore gpu 130/640
+restore gpu 140/640
+restore gpu 150/640
+restore gpu 160/640
+restore gpu 170/640
+restore gpu 180/640
+restore gpu 190/640
+restore gpu 200/640
+restore gpu 210/640
+restore gpu 220/640
+restore gpu 230/640
+restore gpu 240/640
+restore gpu 250/640
+restore gpu 260/640
+restore gpu 270/640
+restore gpu 280/640
+restore gpu 290/640
+restore gpu 300/640
+restore gpu 310/640
+restore gpu 320/640
+restore gpu 330/640
+restore gpu 340/640
+restore gpu 350/640
+restore gpu 360/640
+restore gpu 370/640
+restore gpu 380/640
+restore gpu 390/640
+restore gpu 400/640
+restore gpu 410/640
+restore gpu 420/640
+restore gpu 430/640
+restore gpu 440/640
+restore gpu 450/640
+restore gpu 460/640
+restore gpu 470/640
+restore gpu 480/640
+restore gpu 490/640
+restore gpu 500/640
+restore gpu 510/640
+restore gpu 520/640
+restore gpu 530/640
+restore gpu 540/640
+restore gpu 550/640
+restore gpu 560/640
+restore gpu 570/640
+restore gpu 580/640
+restore gpu 590/640
+restore gpu 600/640
+restore gpu 610/640
+restore gpu 620/640
+restore gpu 630/640
+restore gpu 640/640
+restore cpu 20/160
+restore cpu 40/160
+restore cpu 60/160
+restore cpu 80/160
+restore cpu 100/160
+restore cpu 120/160
+restore cpu 140/160
+restore cpu 160/160
+score 40/800
+score 80/800
+score 120/800
+score 160/800
+score 200/800
+score 240/800
+score 280/800
+score 320/800
+score 360/800
+score 400/800
+score 440/800
+score 480/800
+score 520/800
+score 560/800
+score 600/800
+score 640/800
+score 680/800
+score 720/800
+score 760/800
+score 800/800
+set=sdqa  split=val  method=morph:close=15>mprnet:weights=runs/mprnet_ft_eta0/best.pth  type=combined  n=16  cer_w=0.2512  wer_w=0.3542
+set=sdqa  split=val  method=mprnet:weights=runs/mprnet_ft_eta0/best.pth  type=combined  n=16  cer_w=0.5443  wer_w=0.5689
+set=sdqa  split=val  method=mprnet:weights=runs/mprnet_ft_eta0/best.pth>morph:close=15  type=combined  n=16  cer_w=0.2331  wer_w=0.3223
+set=sdqa  split=val  method=mprnet:weights=runs/mprnet_ft_eta0/best.pth>unet:ckpt=gain_ub_s  type=combined  n=16  cer_w=0.2677  wer_w=0.3427
+set=sdqa  split=val  method=unet:ckpt=gain_ub_s>mprnet:weights=runs/mprnet_ft_eta0/best.pth  type=combined  n=16  cer_w=0.2578  wer_w=0.3425
+set=synthetic  split=val  method=morph:close=15>mprnet:weights=runs/mprnet_ft_eta0/best.pth  type=combined  n=144  cer_w=0.4250  wer_w=0.5861  psnr=24.3152  ssim=0.9291
+set=synthetic  split=val  method=mprnet:weights=runs/mprnet_ft_eta0/best.pth  type=combined  n=144  cer_w=0.5995  wer_w=0.7077  psnr=13.6590  ssim=0.8679
+set=synthetic  split=val  method=mprnet:weights=runs/mprnet_ft_eta0/best.pth>morph:close=15  type=combined  n=144  cer_w=0.4387  wer_w=0.6003  psnr=24.3209  ssim=0.9262
+set=synthetic  split=val  method=mprnet:weights=runs/mprnet_ft_eta0/best.pth>unet:ckpt=gain_ub_s  type=combined  n=144  cer_w=0.4479  wer_w=0.6114  psnr=17.1281  ssim=0.9123
+set=synthetic  split=val  method=unet:ckpt=gain_ub_s>mprnet:weights=runs/mprnet_ft_eta0/best.pth  type=combined  n=144  cer_w=0.4349  wer_w=0.5948  psnr=17.0937  ssim=0.9154
+VAL_JOINT_DONE
+OMP: Warning #96: Cannot form a team with 4 threads, using 1 instead.
+OMP: Hint Consider unsetting KMP_DEVICE_THREAD_LIMIT (KMP_ALL_THREADS), KMP_TEAMS_THREAD_LIMIT, and OMP_THREAD_LIMIT (if any are set).
+restore gpu 10/364
+restore gpu 20/364
+restore gpu 30/364
+restore gpu 40/364
+restore gpu 50/364
+restore gpu 60/364
+restore gpu 70/364
+restore gpu 80/364
+restore gpu 90/364
+restore gpu 100/364
+restore gpu 110/364
+restore gpu 120/364
+restore gpu 130/364
+restore gpu 140/364
+restore gpu 150/364
+restore gpu 160/364
+restore gpu 170/364
+restore gpu 180/364
+restore gpu 190/364
+restore gpu 200/364
+restore gpu 210/364
+restore gpu 220/364
+restore gpu 230/364
+restore gpu 240/364
+restore gpu 250/364
+restore gpu 260/364
+restore gpu 270/364
+restore gpu 280/364
+restore gpu 290/364
+restore gpu 300/364
+restore gpu 310/364
+restore gpu 320/364
+restore gpu 330/364
+restore gpu 340/364
+restore gpu 350/364
+restore gpu 360/364
+restore gpu 364/364
+restore cpu 20/182
+restore cpu 40/182
+restore cpu 60/182
+restore cpu 80/182
+restore cpu 100/182
+restore cpu 120/182
+restore cpu 140/182
+restore cpu 160/182
+restore cpu 180/182
+restore cpu 182/182
+score 40/546
+score 80/546
+score 120/546
+score 160/546
+score 200/546
+score 240/546
+score 280/546
+score 320/546
+score 360/546
+score 400/546
+score 440/546
+score 480/546
+score 520/546
+score 546/546
+set=hradis  split=test  method=input  type=motion  n=94  cer_w=0.4815  wer_w=0.6031  psnr=22.0637  psnr_inf=1  ssim=0.9018
+set=hradis  split=test  method=mprnet  type=motion  n=94  cer_w=0.3533  wer_w=0.4684  psnr=22.1008  ssim=0.9139
+set=hradis  split=test  method=mprnet:weights=runs/mprnet_ft_eta0/best.pth  type=motion  n=94  cer_w=0.2113  wer_w=0.2827  psnr=23.8697  ssim=0.9468
+set=sdqa  split=test  method=input  type=motion  n=16  cer_w=0.4288  wer_w=0.5872
+set=sdqa  split=test  method=mprnet  type=motion  n=16  cer_w=0.3032  wer_w=0.5098
+set=sdqa  split=test  method=mprnet:weights=runs/mprnet_ft_eta0/best.pth  type=motion  n=16  cer_w=0.0689  wer_w=0.2033
+set=synthetic  split=test  method=input  type=motion  n=72  cer_w=0.6108  wer_w=0.7691  psnr=20.2040  ssim=0.8766
+set=synthetic  split=test  method=mprnet  type=motion  n=72  cer_w=0.3869  wer_w=0.5176  psnr=21.4401  ssim=0.9091
+set=synthetic  split=test  method=mprnet:weights=runs/mprnet_ft_eta0/best.pth  type=motion  n=72  cer_w=0.1889  wer_w=0.3171  psnr=26.7103  ssim=0.9544
+TEST_MOTION_DONE
+restore cpu-prefix 20/320
+restore cpu-prefix 40/320
+restore cpu-prefix 60/320
+restore cpu-prefix 80/320
+restore cpu-prefix 100/320
+restore cpu-prefix 120/320
+restore cpu-prefix 140/320
+restore cpu-prefix 160/320
+restore cpu-prefix 180/320
+restore cpu-prefix 200/320
+restore cpu-prefix 220/320
+restore cpu-prefix 240/320
+restore cpu-prefix 260/320
+restore cpu-prefix 280/320
+restore cpu-prefix 300/320
+restore cpu-prefix 320/320
+OMP: Warning #96: Cannot form a team with 4 threads, using 1 instead.
+OMP: Hint Consider unsetting KMP_DEVICE_THREAD_LIMIT (KMP_ALL_THREADS), KMP_TEAMS_THREAD_LIMIT, and OMP_THREAD_LIMIT (if any are set).
+restore gpu 10/960
+restore gpu 20/960
+restore gpu 30/960
+restore gpu 40/960
+restore gpu 50/960
+restore gpu 60/960
+restore gpu 70/960
+restore gpu 80/960
+restore gpu 90/960
+restore gpu 100/960
+restore gpu 110/960
+restore gpu 120/960
+restore gpu 130/960
+restore gpu 140/960
+restore gpu 150/960
+restore gpu 160/960
+restore gpu 170/960
+restore gpu 180/960
+restore gpu 190/960
+restore gpu 200/960
+restore gpu 210/960
+restore gpu 220/960
+restore gpu 230/960
+restore gpu 240/960
+restore gpu 250/960
+restore gpu 260/960
+restore gpu 270/960
+restore gpu 280/960
+restore gpu 290/960
+restore gpu 300/960
+restore gpu 310/960
+restore gpu 320/960
+restore gpu 330/960
+restore gpu 340/960
+restore gpu 350/960
+restore gpu 360/960
+restore gpu 370/960
+restore gpu 380/960
+restore gpu 390/960
+restore gpu 400/960
+restore gpu 410/960
+restore gpu 420/960
+restore gpu 430/960
+restore gpu 440/960
+restore gpu 450/960
+restore gpu 460/960
+restore gpu 470/960
+restore gpu 480/960
+restore gpu 490/960
+restore gpu 500/960
+restore gpu 510/960
+restore gpu 520/960
+restore gpu 530/960
+restore gpu 540/960
+restore gpu 550/960
+restore gpu 560/960
+restore gpu 570/960
+restore gpu 580/960
+restore gpu 590/960
+restore gpu 600/960
+restore gpu 610/960
+restore gpu 620/960
+restore gpu 630/960
+restore gpu 640/960
+restore gpu 650/960
+restore gpu 660/960
+restore gpu 670/960
+restore gpu 680/960
+restore gpu 690/960
+restore gpu 700/960
+restore gpu 710/960
+restore gpu 720/960
+restore gpu 730/960
+restore gpu 740/960
+restore gpu 750/960
+restore gpu 760/960
+restore gpu 770/960
+restore gpu 780/960
+restore gpu 790/960
+restore gpu 800/960
+restore gpu 810/960
+restore gpu 820/960
+restore gpu 830/960
+restore gpu 840/960
+restore gpu 850/960
+restore gpu 860/960
+restore gpu 870/960
+restore gpu 880/960
+restore gpu 890/960
+restore gpu 900/960
+restore gpu 910/960
+restore gpu 920/960
+restore gpu 930/960
+restore gpu 940/960
+restore gpu 950/960
+restore gpu 960/960
+restore cpu 20/480
+restore cpu 40/480
+restore cpu 60/480
+restore cpu 80/480
+restore cpu 100/480
+restore cpu 120/480
+restore cpu 140/480
+restore cpu 160/480
+restore cpu 180/480
+restore cpu 200/480
+restore cpu 220/480
+restore cpu 240/480
+restore cpu 260/480
+restore cpu 280/480
+restore cpu 300/480
+restore cpu 320/480
+restore cpu 340/480
+restore cpu 360/480
+restore cpu 380/480
+restore cpu 400/480
+restore cpu 420/480
+restore cpu 440/480
+restore cpu 460/480
+restore cpu 480/480
+score 40/1440
+score 80/1440
+score 120/1440
+score 160/1440
+score 200/1440
+score 240/1440
+score 280/1440
+score 320/1440
+score 360/1440
+score 400/1440
+score 440/1440
+score 480/1440
+score 520/1440
+score 560/1440
+score 600/1440
+score 640/1440
+score 680/1440
+score 720/1440
+score 760/1440
+score 800/1440
+score 840/1440
+score 880/1440
+score 920/1440
+score 960/1440
+score 1000/1440
+score 1040/1440
+score 1080/1440
+score 1120/1440
+score 1160/1440
+score 1200/1440
+score 1240/1440
+score 1280/1440
+score 1320/1440
+score 1360/1440
+score 1400/1440
+score 1440/1440
+set=sdqa  split=test  method=input  type=combined  n=16  cer_w=0.8377  wer_w=0.8655
+set=sdqa  split=test  method=morph:close=15>mprnet:weights=runs/mprnet_ft_eta0/best.pth  type=combined  n=16  cer_w=0.2162  wer_w=0.2916
+set=sdqa  split=test  method=mprnet:weights=runs/mprnet_ft_eta0/best.pth  type=combined  n=16  cer_w=0.5896  wer_w=0.6022
+set=sdqa  split=test  method=mprnet:weights=runs/mprnet_ft_eta0/best.pth>morph:close=15  type=combined  n=16  cer_w=0.2422  wer_w=0.2920
+set=sdqa  split=test  method=mprnet:weights=runs/mprnet_ft_eta0/best.pth>unet:ckpt=gain_ub_s  type=combined  n=16  cer_w=0.2385  wer_w=0.2804
+set=sdqa  split=test  method=unet:ckpt=gain_ub_s  type=combined  n=16  cer_w=0.3314  wer_w=0.4216
+set=sdqa  split=test  method=unet:ckpt=gain_ub_s>mprnet:weights=runs/mprnet_ft_eta0/best.pth  type=combined  n=16  cer_w=0.2399  wer_w=0.2800
+set=sdqa  split=test  method=unet:ckpt=gain_ub_s>wiener:lam=0.01,boundary=reflect  type=combined  n=16  cer_w=0.5181  wer_w=0.6643
+set=sdqa  split=test  method=wiener:lam=0.01,boundary=reflect>unet:ckpt=gain_ub_s  type=combined  n=16  cer_w=0.4990  wer_w=0.6800
+set=synthetic  split=test  method=input  type=combined  n=144  cer_w=0.6879  wer_w=0.8156  psnr=13.7328  ssim=0.8338
+set=synthetic  split=test  method=morph:close=15>mprnet:weights=runs/mprnet_ft_eta0/best.pth  type=combined  n=144  cer_w=0.1784  wer_w=0.2922  psnr=24.4397  ssim=0.9486
+set=synthetic  split=test  method=mprnet:weights=runs/mprnet_ft_eta0/best.pth  type=combined  n=144  cer_w=0.3499  wer_w=0.4510  psnr=14.9171  ssim=0.9037
+set=synthetic  split=test  method=mprnet:weights=runs/mprnet_ft_eta0/best.pth>morph:close=15  type=combined  n=144  cer_w=0.1878  wer_w=0.3104  psnr=24.8838  ssim=0.9490
+set=synthetic  split=test  method=mprnet:weights=runs/mprnet_ft_eta0/best.pth>unet:ckpt=gain_ub_s  type=combined  n=144  cer_w=0.2019  wer_w=0.3162  psnr=17.7072  ssim=0.9385
+set=synthetic  split=test  method=unet:ckpt=gain_ub_s  type=combined  n=144  cer_w=0.6218  wer_w=0.7575  psnr=16.1695  ssim=0.8638
+set=synthetic  split=test  method=unet:ckpt=gain_ub_s>mprnet:weights=runs/mprnet_ft_eta0/best.pth  type=combined  n=144  cer_w=0.1898  wer_w=0.3031  psnr=17.6525  ssim=0.9400
+set=synthetic  split=test  method=unet:ckpt=gain_ub_s>wiener:lam=0.01,boundary=reflect  type=combined  n=144  cer_w=0.4530  wer_w=0.6716  psnr=15.2039  ssim=0.7688
+set=synthetic  split=test  method=wiener:lam=0.01,boundary=reflect>unet:ckpt=gain_ub_s  type=combined  n=144  cer_w=0.4973  wer_w=0.7036  psnr=14.6461  ssim=0.7475
+GPU2_DONE

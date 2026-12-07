@@ -86,7 +86,7 @@ def joint():
              (f"{U}>{D}", "$D_{wiener}(I_{unet})$"), (f"{D}>{U}", "$I_{unet}(D_{wiener})$"),
              (f"{I}>{F}", "$D_{mpr}(I_{morph})$"), (f"{F}>{I}", "$I_{morph}(D_{mpr})^\\star$"),
              (f"{U}>{F}", "$D_{mpr}(I_{unet})$"), (f"{F}>{U}", "$I_{unet}(D_{mpr})$")]
-    L = [r"\begin{table}[t]\centering\small",
+    L = [r"\begin{table}[tb]\centering\small",
          r"\caption{Joint artifacts (shading + motion), held-out test, CER (\%). $D(I(Y))$: illumination first. "
          r"$^\star$Final pipeline, frozen on validation (Table~\ref{tab:joint_val}) before any test result was inspected. "
          r"Bold as in Table~\ref{tab:illum}.}\label{tab:joint}",
@@ -104,7 +104,7 @@ def joint():
 def joint_val():
     V = results("val_joint_*.csv")
     pairs = [(I, D, "Morph.", "Wiener"), (U, D, "U-Net", "Wiener"), (I, F, "Morph.", "MPRNet-ft"), (U, F, "U-Net", "MPRNet-ft")]
-    L = [r"\begin{table}[t]\centering\small\setlength{\tabcolsep}{3pt}",
+    L = [r"\begin{table}[tb]\centering\small\setlength{\tabcolsep}{3pt}",
          r"\caption{Processing order on VALIDATION joint artifacts, CER (\%), synthetic / SmartDoc-QA. "
          r"Input: " + cell(V, "synthetic", "combined", "input") + " / " + cell(V, "sdqa", "combined", "input") + r".}\label{tab:joint_val}",
          r"\begin{tabular}{@{}llcc@{}}\toprule $I$ & $D$ & $D(I(Y))$ & $I(D(Y))$\\\midrule"]
@@ -120,7 +120,7 @@ def ablation():
     V = results("val_*.csv")
     def r(lab, s, t, m, psnr=False):
         return lab + " & " + cell(V, s, t, m) + (" & " + cell(V, s, t, m, "psnr") if psnr else " & --") + r"\\"
-    L = [r"\begin{table}[t]\centering\small\setlength{\tabcolsep}{4pt}",
+    L = [r"\begin{table}[tb]\centering\small\setlength{\tabcolsep}{4pt}",
          r"\caption{Validation ablations used for every frozen choice (CER \%, PSNR dB). Test data were not used.}\label{tab:ablation}",
          r"\begin{tabular}{@{}llcc@{}}\toprule Choice & Setting & CER & PSNR\\\midrule"]
     for c in (15, 31, 61):

@@ -33,7 +33,7 @@ The report is [`12_Final_Report/report.pdf`](12_Final_Report/report.pdf).
   scores/               per-image CER/PSNR for every validation and test run (CSV)
   logs/                 console logs of those runs
   runs/                 training curves; selected U-Net checkpoint (gain_ub_s/best.pth)
-  make_report_tables.py, make_figures.py   regenerate the report's tables and figures
+  make_report_tables.py, make_figures.py, make_report_figs_extra.py   regenerate the report's tables and figures
   own_pilot.py          OCR-proxy evaluation of our own photos (photos not included)
 12_Final_Report/        LaTeX source, tables, figures and compiled PDF
 ```
@@ -46,8 +46,9 @@ The report is [`12_Final_Report/report.pdf`](12_Final_Report/report.pdf).
 - **Restored images and caches** (`11_Experiments/outputs/`, about 8 GB).
 - **Fine-tuned MPRNet weights** (77 MB each). Rerun `train_mprnet.py --eta 0`, starting from
   the authors' pretrained deblurring checkpoint.
-- **Our own pilot photographs.** They contain personal information, so only their aggregate
-  proxy scores (`scores/own_pilot_proxy.csv`) are published.
+- **Our own pilot photographs.** Pages P02 and P03 contain personal information, so the photos are
+  not published; only their proxy scores (`scores/own_pilot_proxy.csv`) and the page-P01 example
+  in the report (`figs/fig_own.png`, a generic printed instruction page) are included.
 
 ## Reproducing
 
@@ -58,7 +59,7 @@ pillow pytesseract jiwer torch matplotlib`.
 cd 11_Experiments
 python3 run.py run -m input -m morph:close=15 -s synth:val:illumination --name demo   # restore + score
 python3 run.py summary scores/test_joint_learned.csv                                  # summarize existing scores
-python3 make_report_tables.py && python3 make_figures.py                              # rebuild report tables/figures
+python3 make_report_tables.py && python3 make_figures.py && python3 make_report_figs_extra.py   # rebuild tables/figures
 ```
 
 The `stage_*.sh` scripts list the full validation, training and test runs in order. All
